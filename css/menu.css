@@ -1,0 +1,77 @@
+
+
+  /* Botón redondo flotante para abrir/cerrar */
+        .btn-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            z-index: 501;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+
+        .btn-toggle:hover {
+            background-color: #0056b3;
+        }
+
+        /* Barra de navegación lateral derecha fija */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            right: -250px; /* Oculta fuera de la pantalla a la derecha */
+            width: 250px;
+            height: 100%;
+            background-color: #333;
+            color: white;
+            box-shadow: -4px 0 10px rgba(0,0,0,0.3);
+            transition: right 0.4s ease;
+            z-index: 500;
+            padding-top: 80px;
+            box-sizing: border-box;
+        }
+
+        /* Clase activa para mostrar la barra */
+        .sidebar.active {
+            right: 0; /* Se desliza hacia la pantalla */
+        }
+
+        /* Contenido de la barra lateral con botones redondos */
+        .sidebar-menu {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Enlaces convertidos en botones redondos internos (opcional) */
+        .sidebar-menu a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height: 50px;
+            background-color: #555;
+            color: white;
+            border-radius: 20%;
+            text-decoration: none;
+            font-size: 18px;
+            transition: background-color 0.3s;
+        }
+
+        .sidebar-menu a:hover {
+            background-color: #007BFF;
+        }

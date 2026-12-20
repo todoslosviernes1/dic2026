@@ -1,0 +1,181 @@
+        /* Animación para ocultar/mostrar cada capa */
+        @keyframes secuenciaCarrusel {
+            0%, 8.33% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66%{ opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }			
+        }
+
+        @keyframes secuenciaCarrusel2 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }
+
+        @keyframes secuenciaCarrusel3 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }
+		
+        @keyframes secuenciaCarrusel4 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }		
+
+
+        @keyframes secuenciaCarrusel5 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; } 
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }
+
+        @keyframes secuenciaCarrusel6 {
+            0%, 8.33% { opacity: 0; z-index: 0; } 
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 0; z-index: 0; } 
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }
+		
+        @keyframes secuenciaCarrusel7 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }  
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }	
+		
+		
+
+        @keyframes secuenciaCarrusel8 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+        }
+
+        @keyframes secuenciaCarrusel9 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 1; z-index: 10; }   /* Visible la primera composición */
+            97.66%, 100% { opacity: 0; z-index: 0; }	
+		
+		
+        }
+
+        @keyframes secuenciaCarrusel111 {
+            0%, 8.33% { opacity: 0; z-index: 0; }
+            9.33%, 16.66% { opacity: 0; z-index: 0; }
+            17.66%, 26.66% { opacity: 0; z-index: 0; }
+            27.66%, 35.66% { opacity: 0; z-index: 0; }	
+            36.33%, 46.66% { opacity: 0; z-index: 0; }
+            47.66%, 56.66% { opacity: 0; z-index: 0; }
+            57.66%, 66.66% { opacity: 0; z-index: 0; }	
+            76.33%, 86.66% { opacity: 0; z-index: 0; }
+            87.66%, 96.66% { opacity: 0; z-index: 0; }
+            97.66%, 100% { opacity: 1; z-index: 10; }   /* Visible la primera composición */	
+        }
+
+
+	
+		
+		
+
+        /* Aplicando las animaciones a cada capa */
+        .capa-1 {
+            animation: secuenciaCarrusel 9s infinite ease-in-out;
+        }
+
+        .capa-2 {
+            animation: secuenciaCarrusel2 9s infinite ease-in-out;
+        }
+
+        .capa-3 {
+            animation: secuenciaCarrusel3 9s infinite ease-in-out;
+        }
+		
+        .capa-4 {
+            animation: secuenciaCarrusel4 9s infinite ease-in-out;
+        }		
+		
+        .capa-5 {
+            animation: secuenciaCarrusel5 9s infinite ease-in-out;
+        }
+
+        .capa-6 {
+            animation: secuenciaCarrusel6 9s infinite ease-in-out;
+        }
+
+        .capa-7 {
+            animation: secuenciaCarrusel7 9s infinite ease-in-out;
+        }
+		
+        .capa-8 {
+            animation: secuenciaCarrusel8 9s infinite ease-in-out;
+        }	
+				
+        .capa-9 {
+            animation: secuenciaCarrusel9 9s infinite ease-in-out;
+        }
+
+        .capa-10 {
+            animation: secuenciaCarrusel111 9s infinite ease-in-out;
+        }
