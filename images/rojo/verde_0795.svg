@@ -1,0 +1,190 @@
+<svg class="contenedor-svg" viewBox="0 0 500 500"  xmlns="http://www.w3.org/2000/svg" >
+<!-- 2.  -->
+
+
+<defs>
+<style type="text/css">
+        @import url('estilos-serie.css');
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f00001;
+        }
+
+        .contenedor-svg {
+            width: 400px;
+            height: 400px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+    </style>
+  </defs>
+  
+  
+  
+  <g><!-- FONDO 1: BASICO -->
+  
+        <g >
+            <rect x="10" y="10" width="460" height="460" fill="#01eccc" rx="10" /><!-- muwum-->
+            <text x="200" y="50" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">fondo 2: Cuadrado</text>	
+			<text x="100" y="170" fill="#2C3E50" font-family="'Arial-BoldMT'" font-size="29.376" font-weight="bold" >2: FONDO BASE</text>
+			<image href="share_23.webp" x="40" y="15" width="380" height="380" alt="GIF animado de ejemplo" />
+        </g>
+  
+  </g>
+
+        
+        <!-- COMPOSICIÓN 1: Círculo y texto -->
+        <g class="capa-1">
+
+			<!-- muwum-->
+            <circle cx="350" cy="80" r="40" fill="#3498db" />			
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">1:: Primer Círculo</text>
+<polygon fill="#FA0F0C" points="312.985,203.889 312.985,214.242 302.153,220.341 309.696,224.596 309.696,234.467 330.403,223.19 
+	330.403,213.28 "/>
+<polygon fill="#F9F2F2" points="335.62,191.559 335.62,201.912 324.787,208.012 332.33,212.266 332.33,222.137 353.038,210.86 
+	353.038,200.95 "/>
+			
+        </g>
+
+        <!-- COMPOSICIÓN 2: Cuadrado y texto -->
+        <g class="capa-2">
+
+			<!-- muwum-->		
+            <circle cx="350" cy="80" r="40" fill="#3498db" />	
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">2:: Segundo Cuadrado</text>
+<polygon fill="#FA0F0C" points="312.985,203.889 312.985,214.242 302.153,220.341 309.696,224.596 309.696,234.467 330.403,223.19 
+	330.403,213.28 "/>
+<polygon fill="#F9F2F2" points="335.62,191.559 335.62,201.912 324.787,208.012 332.33,212.266 332.33,222.137 353.038,210.86 
+	353.038,200.95 "/>
+        </g>
+
+        <!-- COMPOSICIÓN 3: Triángulo y texto -->
+        <g class="capa-3">
+	
+			<!-- muwum-->
+            <circle cx="350" cy="80" r="40" fill="#2ecccc" />	
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">3: Tercero Triángulo</text>			
+<polygon fill="#FA0F0C" points="312.985,203.889 312.985,214.242 302.153,220.341 309.696,224.596 309.696,234.467 330.403,223.19 
+	330.403,213.28 "/>
+<polygon fill="#F9F2F2" points="335.62,191.559 335.62,201.912 324.787,208.012 332.33,212.266 332.33,222.137 353.038,210.86 
+	353.038,200.95 "/>
+	
+        </g>
+		
+        <!-- COMPOSICIÓN 4: Círculo y texto -->		
+	    <g class="capa-4">
+
+
+			<!-- muwum-->
+            <circle cx="350" cy="80" r="40" fill="#3498db" />			
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">4:: Cuatro Círculo</text>
+	<polygon fill="#FA0F0C" points="265.456,228.685 265.456,239.038 254.624,245.137 262.167,249.392 262.167,259.263 
+		282.874,247.986 282.874,238.076 	"/>
+	<polygon fill="#F9F2F2" points="288.092,216.355 288.092,226.708 277.259,232.808 284.802,237.062 284.802,246.933 305.51,235.656 
+		305.51,225.746 	"/>
+			
+        </g>
+
+	
+		
+	    <!-- COMPOSICIÓN 5: Círculo y texto -->
+        <g class="capa-5">
+
+			<!-- muwum-->
+            <circle cx="350" cy="80" r="40" fill="#3498db" />			
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">5:: Cinco Círculo</text>
+	<polygon fill="#FA0F0C" points="265.456,228.685 265.456,239.038 254.624,245.137 262.167,249.392 262.167,259.263 
+		282.874,247.986 282.874,238.076 	"/>
+	<polygon fill="#F9F2F2" points="288.092,216.355 288.092,226.708 277.259,232.808 284.802,237.062 284.802,246.933 305.51,235.656 
+		305.51,225.746 	"/>
+        </g>
+
+        <!-- COMPOSICIÓN 6: Cuadrado y texto -->
+        <g class="capa-6">
+
+			<!-- muwum-->
+            <circle cx="350" cy="80" r="40" fill="#3498db" />
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">6::Seis Cuadrado</text>
+	<polygon fill="#FA0F0C" points="265.456,228.685 265.456,239.038 254.624,245.137 262.167,249.392 262.167,259.263 
+		282.874,247.986 282.874,238.076 	"/>
+	<polygon fill="#F9F2F2" points="288.092,216.355 288.092,226.708 277.259,232.808 284.802,237.062 284.802,246.933 305.51,235.656 
+		305.51,225.746 	"/>
+        </g>
+
+        <!-- COMPOSICIÓN 7: Triángulo y texto -->
+        <g class="capa-7">
+
+
+			<!-- muwum-->
+			<circle cx="350" cy="80" r="40" fill="#3498db" />			
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle"> 7:: Siete Triángulo</text>
+	<polygon fill="#FA0F0C" points="216.496,253.667 216.496,264.02 205.664,270.12 213.207,274.375 213.207,284.246 233.914,272.968 
+		233.914,263.058 	"/>
+	<polygon fill="#F9F2F2" points="239.132,241.337 239.132,251.69 228.299,257.791 235.842,262.044 235.842,271.916 256.55,260.638 
+		256.55,250.728 	"/>
+
+        </g>
+		
+        <!-- COMPOSICIÓN 8: Círculo y texto 	-->
+	    <g class="capa-8">
+		
+			<!-- muwum-->	
+            <circle cx="350" cy="80" r="40" fill="#3498db" />
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">8::Ocho Círculo</text>
+	<polygon fill="#FA0F0C" points="216.496,253.667 216.496,264.02 205.664,270.12 213.207,274.375 213.207,284.246 233.914,272.968 
+		233.914,263.058 	"/>
+	<polygon fill="#F9F2F2" points="239.132,241.337 239.132,251.69 228.299,257.791 235.842,262.044 235.842,271.916 256.55,260.638 
+		256.55,250.728 	"/>	
+        </g>	
+	
+		
+		<!-- COMPOSICIÓN 9: Círculo y texto -->
+        <g class="capa-9">
+
+
+			<!-- muwum-->
+			
+            <circle cx="350" cy="80" r="40" fill="#3498db" />
+            <text x="200" y="420" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">9:: Nueve Círculo</text>
+	<polygon fill="#FA0F0C" points="216.496,253.667 216.496,264.02 205.664,270.12 213.207,274.375 213.207,284.246 233.914,272.968 
+		233.914,263.058 	"/>
+	<polygon fill="#F9F2F2" points="239.132,241.337 239.132,251.69 228.299,257.791 235.842,262.044 235.842,271.916 256.55,260.638 
+		256.55,250.728 	"/>
+			
+			
+			
+        </g>
+
+        <!-- COMPOSICIÓN 10: Cuadrado y texto 
+            <polygon points="350,80 300,60 300,260 310,260" fill="#2ecc71" />
+			<polygon fill-rule="evenodd" clip-rule="evenodd" fill="#000F0C" points="350,80 200,90 40,70 "/>
+            <rect x="320" y="40" width="60" height="60" fill="#e74c3c" rx="10" />		
+		
+		
+		
+        <g class="capa-10">
+            <rect x="120" y="100" width="160" height="160" fill="#eeeecc" rx="10" />
+            <text x="200" y="320" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2c3e50" text-anchor="middle">Composición 10: Cuadrado</text>
+        </g>-->
+		
+		
+		
+		
+		
+    </svg>
+
+
+
+
+
+
+<!-- 2.  
+<svg width="100%" height="100%" viewBox="0 0 500 500">
+</svg>-->
